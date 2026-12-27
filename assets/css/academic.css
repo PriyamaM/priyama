@@ -184,8 +184,27 @@ dd { margin: 0 0 .8rem; }
   .travels { grid-template-columns: 1fr; gap: 1.5rem; }
 }
 .travel-entry-photo { text-align: center; margin-bottom: .4rem; }
-.travel-photo-link { display: block; width: fit-content; max-width: min(100%, 20rem); margin: 0 auto; }
-.travel-entry-photo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 19rem; margin: 0 auto; object-fit: contain; }
+.travel-photo-link {
+  display: block;
+  width: 100%;
+  max-width: 23rem;
+  aspect-ratio: 25 / 16;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.travel-entry-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/* Keep the subjects of portrait photographs within the uniform landscape frames. */
+.travel-entry-photo img[src$="alhambra.webp"] { object-position: center 53%; }
+.travel-entry-photo img[src$="kites-beach-2.webp"] { object-position: center 53%; }
+.travel-entry-photo img[src$="venice.webp"] { object-position: center 43%; }
+.travel-entry-photo img[src$="blue-grotto.webp"] { object-position: center 61%; }
+.travel-entry-photo img[src$="pompeii.webp"] { object-position: center 26%; }
 .travel-description { text-align: center; }
 .travel-entry-caption { display: inline-block; list-style: none; color: var(--link); font-size: .88rem; line-height: 1.45; padding: .2rem 0; }
 .travel-entry-caption::-webkit-details-marker { display: none; }
