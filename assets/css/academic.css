@@ -204,7 +204,12 @@ dd { margin: 0 0 .8rem; }
 .travel-entry-photo img[src$="kites-beach-2.webp"] { object-position: center 53%; }
 .travel-entry-photo img[src$="venice.webp"] { object-position: center 43%; }
 .travel-entry-photo img[src$="blue-grotto.webp"] { object-position: center 61%; }
-.travel-entry-photo img[src$="pompeii.webp"] { object-position: center 26%; }
+.travel-entry-photo img[src$="pompeii.webp"] {
+  object-position: right 22%;
+  transform: scale(1.22);
+  transform-origin: right 45%;
+  filter: contrast(1.045) saturate(1.035);
+}
 .travel-description { text-align: center; }
 .travel-entry-caption { display: inline-block; list-style: none; color: var(--link); font-size: .88rem; line-height: 1.45; padding: .2rem 0; }
 .travel-entry-caption::-webkit-details-marker { display: none; }
