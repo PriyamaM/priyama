@@ -98,11 +98,26 @@ img { max-width: 100%; height: auto; }
 .papers { padding: 0; list-style: none; }
 .papers > li { margin-bottom: 1.45rem; }
 .papers h3 { margin: 0 0 .2rem; font-size: 1rem; font-weight: bold; }
-.papers details, .authors, figcaption, footer, .quote-context, .map-legend {
+.papers details, .paper-actions, .paper-action-panel, .authors, figcaption, footer, .quote-context, .map-legend {
   color: var(--muted);
   font-size: .88rem;
 }
 .papers ul { margin: .35rem 0; }
+.paper-actions {
+  display: flex;
+  align-items: baseline;
+  gap: .35rem 1rem;
+  flex-wrap: wrap;
+}
+.paper-actions button {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .28em;
+  color: var(--link);
+}
+.paper-actions button::before { content: "▸"; }
+.paper-actions button[aria-expanded="true"]::before { content: "▾"; }
+.paper-action-panel { margin-top: .35rem; }
 .miscellany li { margin-bottom: .8rem; }
 .miscellany li::marker { color: var(--muted); }
 .miscellany li:target a { text-decoration: underline; }
