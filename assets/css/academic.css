@@ -204,12 +204,10 @@ dd { margin: 0 0 .8rem; }
 .travel-entry-photo img[src$="kites-beach-2.webp"] { object-position: center 53%; }
 .travel-entry-photo img[src$="venice.webp"] { object-position: center 43%; }
 .travel-entry-photo img[src$="blue-grotto.webp"] { object-position: center 61%; }
-.travel-entry-photo img[src$="pompeii.webp"] {
+.travel-entry-photo img[src$="pompeii-enhanced.webp"] {
   object-position: right 22%;
   transform: scale(1.22);
   transform-origin: right 45%;
-  filter: brightness(.95) contrast(1.19) saturate(1.24);
-  filter: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22detail%22%20color-interpolation-filters%3D%22sRGB%22%20x%3D%22-3%25%22%20y%3D%22-3%25%22%20width%3D%22106%25%22%20height%3D%22106%25%22%3E%3CfeConvolveMatrix%20order%3D%223%22%20kernelMatrix%3D%220%20-.12%200%20-.12%201.48%20-.12%200%20-.12%200%22%20edgeMode%3D%22duplicate%22%20preserveAlpha%3D%22true%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#detail") brightness(.95) contrast(1.19) saturate(1.24);
 }
 .travel-description { text-align: center; }
 .travel-entry-caption { display: inline-block; list-style: none; color: var(--link); font-size: .88rem; line-height: 1.45; padding: .2rem 0; }
