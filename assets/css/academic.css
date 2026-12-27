@@ -1,7 +1,7 @@
 :root {
   --ink: #21282f;
   --muted: #555f69;
-  --link: #2b4157;
+  --link: #0b2342;
   --line: #ccd3d8;
   --paper: white;
 }
@@ -9,7 +9,7 @@
   :root {
     --ink: #eceef0;
     --muted: #b9c1c8;
-    --link: #a9bed0;
+    --link: #9bafc7;
     --line: #47505a;
     --paper: #191d21;
     color-scheme: dark;
