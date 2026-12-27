@@ -1,0 +1,173 @@
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your entire site, values
+# which you are expected to set up once and rarely need to edit after that.
+# For technical reasons, this file is *NOT* reloaded automatically when you use
+# `jekyll serve -l -H localhost`. If you change this file, please restart the 
+# server process.
+
+# Basic Site Settings
+locale                   : "en-GB"
+title                    : "Priyama Majumdar"
+title_separator          : "-"
+name                     : &name "Priyama Majumdar"
+description              : &description "Academic website of Priyama Majumdar, applied microeconomist"
+url                      : https://priyamam.github.io
+baseurl                  : "/priyama"
+repository               : "PriyamaM/priyama"
+cv_url                   : "https://www.dropbox.com/scl/fi/ujc1c8idtsf51lylyj329/Priyama-CV.pdf?rlkey=0remazrw3pn6lo3phczwjjwaw&dl=0"
+
+# Site Author - The following control what appear as part of the author content on the side bar.
+#               If a field is blank the icon and link will not appear, otherwise it will be shown.
+#               Additional customization can be done by editing /_includes/author-profile.html
+author:
+  # Biographic information
+  avatar           : "profile-long.jpg"
+  name             : "Priyama Majumdar"
+  bio              : "Postdoctoral Fellow in Economics"
+  location         : "Oxford, UK"
+  employer         : "Princeton University"
+  email            : "priyama.majumdar@warwick.ac.uk"
+
+  # Academic websites
+  googlescholar    :
+
+atom_feed:
+  path                   : # blank (default) uses feed.xml
+
+
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+alexa_site_verification  :
+yandex_site_verification :
+
+
+# Social Sharing
+og_image                 :  # Social media default site image
+og_description           :  # Social media default site image description
+# For specifying social profiles
+# - https://developers.google.com/structured-data/customize/social-profiles
+social:
+  type                   : # Person or Organization (defaults to Person)
+  name                   : # If the user or organization name differs from the site's name
+  links: # An array of links to social media profiles
+
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+exclude:
+  - files
+  - _pages/about.md
+  - _pages/economist-quiz.md
+  - _pages/fun.md
+  - _pages/genealogy.html
+  - _pages/presentation-map.html
+  - _pages/quotes.html
+  - _pages/service.md
+  - _pages/swimming.md
+  - _pages/trampolining.html
+  - images/Swimming_Pictures
+  - images/IMG_0425.jpg
+  - images/IMG_4196.jpeg
+  - images/Michael_Challis_pfp.jpg
+  - images/manifest.json
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - CHANGELOG
+  - Capfile
+  - config
+  - Dockerfile
+  - docker-compose.yaml
+  - Gemfile
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE-template
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - Rakefile
+  - README
+  - README.md
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+
+defaults:
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: academic
+      author_profile: true
+
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Etc/UTC # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+
+# HTML Compression
+# - https://jch.penibelst.de/
+compress_html:
+  clippings: all
+  ignore:
+    envs: development

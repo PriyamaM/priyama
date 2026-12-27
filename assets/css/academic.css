@@ -1,0 +1,156 @@
+:root {
+  --ink: #21282f;
+  --muted: #555f69;
+  --link: #175c84;
+  --line: #ccd3d8;
+  --paper: white;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eceef0;
+    --muted: #b9c1c8;
+    --link: #93ccef;
+    --line: #47505a;
+    --paper: #191d21;
+    color-scheme: dark;
+  }
+}
+body {
+  max-width: 58rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 5rem;
+  font: .95rem/1.6 Georgia, "Times New Roman", serif;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+a, button, summary {
+  color: var(--link);
+  cursor: pointer;
+  text-underline-offset: .18em;
+  text-decoration-thickness: 1px;
+}
+a { text-decoration: none; }
+a:hover, button:hover, summary:hover, [aria-current] { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+button { font: inherit; padding: 0; background: none; border: none; }
+header, nav, .genealogy-links, .genealogy-controls,
+.sue-challis-links, .economist-share-actions, .map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem 1.1rem;
+}
+header {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .8rem;
+  margin-bottom: 2rem;
+}
+.name { color: inherit; font-size: 1.25rem; }
+h1, h2, h3 { font-weight: normal; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 1.4rem; margin: 0 0 1rem; }
+h2 {
+  font-size: 1.2rem;
+  margin: 2rem 0 .9rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .6rem; }
+p { margin: 0 0 .85rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .35rem; }
+img { max-width: 100%; height: auto; }
+[id] { scroll-margin-top: 1rem; }
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 12.5rem);
+  align-items: center;
+  gap: 2.5rem;
+}
+.bio { min-width: 0; }
+.bio p:last-child { margin-bottom: 0; }
+.profile {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+.profile-photo {
+  display: block;
+  aspect-ratio: 10 / 11;
+  overflow: hidden;
+}
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+#research { margin-top: 1.6rem; }
+@media (max-width: 44rem) {
+  .intro { grid-template-columns: minmax(0, 1fr) minmax(0, 10rem); gap: 1.5rem; }
+}
+@media (max-width: 34rem) {
+  .intro { grid-template-columns: 1fr; gap: 1.25rem; }
+  .profile { justify-self: center; width: min(10.5rem, 100%); }
+}
+.papers { padding: 0; list-style: none; }
+.papers > li { margin-bottom: 1.45rem; }
+.papers h3 { margin: 0 0 .2rem; font-size: 1rem; font-weight: bold; }
+.papers details, .authors, figcaption, footer, .quote-context, .map-legend {
+  color: var(--muted);
+  font-size: .88rem;
+}
+.papers ul { margin: .35rem 0; }
+.miscellany li { margin-bottom: .8rem; }
+.miscellany li::marker { color: var(--muted); }
+.miscellany li:target a { text-decoration: underline; }
+.genealogy-rotator { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; }
+.genealogy-rotator h2 { margin-top: 0; padding: 0; border: none; }
+.genealogy-controls { margin-top: .75rem; }
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 2px solid var(--line); }
+.quote-item p:first-child { margin-bottom: .25rem; }
+.dialogue p {
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  gap: .5rem;
+  align-items: baseline;
+}
+.dialogue strong { font-size: .92rem; color: var(--muted); }
+.swim-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; }
+.wide { max-width: 80rem; }
+#presentations-map { height: clamp(20rem, 70vh, 56rem); }
+.map-legend { margin: .6rem 0; }
+.map-legend-swatch, .presentation-popup-pin {
+  display: inline-block;
+  width: .65rem;
+  height: .65rem;
+  margin-right: .35rem;
+  border-radius: 50%;
+}
+.presentation-pin {
+  width: 16px;
+  height: 16px;
+  margin: 5px 2px;
+  border-radius: 50% 50% 50% 0;
+  border: 2px solid white;
+  transform: rotate(-45deg);
+}
+fieldset { border: 0; padding: 0; margin: 1.5rem 0; min-width: 0; }
+legend, dt { font-weight: bold; }
+.economist-question-number { display: block; font-weight: normal; color: var(--muted); }
+.economist-answer-card { display: flex; gap: .5rem; align-items: baseline; cursor: pointer; padding: .25rem 0; }
+.economist-quiz-submit, .economist-retake { border: 1px solid; padding: .3rem .8rem; margin: .75rem 0; }
+dd { margin: 0 0 .8rem; }
+@media (max-width: 34rem) {
+  body { padding-top: 1.25rem; font-size: .95rem; }
+  header { margin-bottom: 1.5rem; }
+  nav { gap: .5rem .85rem; }
+  .swim-gallery, .genealogy-rotator { grid-template-columns: 1fr; }
+  #genealogy-photo { max-width: 7rem; }
+}
+#genealogy-photo { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.leaflet-popup-content { color: #222; }
