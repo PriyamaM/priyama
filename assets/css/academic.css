@@ -187,3 +187,6 @@ dd { margin: 0 0 .8rem; }
 .travel-entry-text { text-align: left; margin-top: .85rem; }
 .travel-entry-text p:last-child { margin-bottom: 0; }
 .travel-entry-text a { text-decoration: underline; }
+
+/* Keep closed travel descriptions hidden even if browser styles differ. */
+.travel-description:not([open]) > .travel-entry-text { display: none !important; }

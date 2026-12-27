@@ -5,8 +5,8 @@ main:
     url: /#publications
   - title: "Contact"
     url: /#contact
-  - title: "Travels"
-    url: /photos.html
   - title: "CV"
     url: "https://www.dropbox.com/scl/fi/ujc1c8idtsf51lylyj329/Priyama-CV.pdf?rlkey=0remazrw3pn6lo3phczwjjwaw&dl=0"
     new_tab: true
+  - title: "Travels"
+    url: /photos.html
