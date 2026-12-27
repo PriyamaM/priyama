@@ -198,3 +198,7 @@ dd { margin: 0 0 .8rem; }
 
 /* Keep closed travel descriptions hidden even if browser styles differ. */
 .travel-description:not([open]) > .travel-entry-text { display: none !important; }
+
+/* Captions without a supplied description stay plain, without an empty disclosure. */
+.travel-caption-plain { color: var(--muted); cursor: default; }
+.travel-caption-plain::after { content: none; }
