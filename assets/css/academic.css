@@ -204,6 +204,11 @@ dd { margin: 0 0 .8rem; }
 .travel-entry-photo img[src$="kites-beach-2.webp"] { object-position: center 53%; }
 .travel-entry-photo img[src$="venice.webp"] { object-position: center 43%; }
 .travel-entry-photo img[src$="blue-grotto.webp"] { object-position: center 61%; }
+.travel-entry-photo img[src$="art-auction.webp"] {
+  object-position: center;
+  transform: scale(1.8);
+  transform-origin: 40% 52.5%;
+}
 .travel-entry-photo img[src$="pompeii-enhanced.webp"] {
   object-position: right 22%;
   transform: scale(1.22);
