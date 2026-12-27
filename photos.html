@@ -237,10 +237,13 @@ permalink: /photos.html
 
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <a class="travel-photo-link" href="{{ '/images/travels/sea-through-the-rocks.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View full-size photo: A window onto the sea"><img src="{{ '/images/travels/sea-through-the-rocks.jpg' | relative_url }}" alt="Sunlight breaks over the rim of a rocky opening framing a small boat at sea." width="2048" height="1536" decoding="async" loading="lazy" /></a>
+    <video class="travel-photo-link travel-video" controls playsinline preload="none" poster="{{ '/images/travels/papa-joes-jazzlokal.jpg' | relative_url }}" aria-label="Live music at Papa Joe’s Jazzlokal">
+      <source src="{{ '/images/travels/papa-joes-jazzlokal.mp4' | relative_url }}" type="video/mp4" />
+      <a href="{{ '/images/travels/papa-joes-jazzlokal.mp4' | relative_url }}">Play the video</a>.
+    </video>
   </div>
   <div class="travel-description">
-    <span class="travel-entry-caption travel-caption-plain">A window onto the sea</span>
+    <span class="travel-entry-caption travel-caption-plain">Papa Joe’s Jazzlokal</span>
   </div>
 </div>
 

@@ -237,3 +237,10 @@ dd { margin: 0 0 .8rem; }
 /* Captions without a supplied description stay plain, without an empty disclosure. */
 .travel-caption-plain { color: var(--muted); cursor: default; }
 .travel-caption-plain::after { content: none; }
+
+/* Keep travel videos within the same frame as the photographs. */
+.travel-entry-photo .travel-video {
+  object-fit: contain;
+  background: #111;
+  height: auto;
+}
