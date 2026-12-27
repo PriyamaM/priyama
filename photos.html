@@ -1,52 +1,13 @@
-<style>
-  .travel-entry {
-    max-width: 760px;
-    margin: 40px auto 56px auto;
-  }
+---
+layout: academic
+title: Travels
+permalink: /photos.html
+---
 
-  .travel-entry-photo {
-    text-align: center;
-    margin-bottom: 22px;
-  }
-
-  .travel-entry img {
-    display: block;
-    width: 400px;
-    max-width: 70%;
-    height: auto;
-    margin: 0 auto 18px auto;
-    border: 1px solid #222;
-  }
-
-  .travel-entry-caption {
-    margin: 0;
-    font-size: 1rem;
-    line-height: 1.4;
-    color: #222;
-    text-align: center;
-  }
-
-  .travel-entry-text {
-    max-width: 760px;
-    margin: 0 auto;
-    font-size: 1.02rem;
-    line-height: 1.7;
-    text-align: left;
-  }
-
-  .travel-entry-text p {
-    margin: 0;
-  }
-
-  .travel-entry-text a {
-    color: #0000EE;
-    text-decoration: underline;
-  }
-</style>
-
+<div class="travels">
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <img src="stonehenge.jpg" alt="Stonehenge, Wiltshire" />
+    <img src="{{ '/stonehenge.jpg' | relative_url }}" alt="Stonehenge, Wiltshire" decoding="async" />
     <div class="travel-entry-caption">
       Stonehenge, Wiltshire, England / 2026
     </div>
@@ -69,7 +30,7 @@
 
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <img src="romanbath.jpg" alt="Roman Baths, Bath" />
+    <img src="{{ '/romanbath.jpg' | relative_url }}" alt="Roman Baths, Bath" decoding="async" loading="lazy" />
     <div class="travel-entry-caption">
       Roman Baths, Bath, England / 2026
     </div>
@@ -89,7 +50,7 @@
 
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <img src="redfort.jpg" alt="Red Fort, Delhi" />
+    <img src="{{ '/redfort.jpg' | relative_url }}" alt="Red Fort, Delhi" decoding="async" loading="lazy" />
     <div class="travel-entry-caption">
       Red Fort, Delhi, India / 2025
     </div>
@@ -108,7 +69,7 @@
 
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <img src="belfast.jpg" alt="Belfast, Northern Ireland" />
+    <img src="{{ '/belfast.jpg' | relative_url }}" alt="Belfast, Northern Ireland" decoding="async" loading="lazy" />
     <div class="travel-entry-caption">
       Bobby Sands mural on Sevastopol Street, Belfast, Northern Ireland / 2025
     </div>
@@ -124,7 +85,7 @@
 
 <div class="travel-entry">
   <div class="travel-entry-photo">
-    <img src="warwick.jpg" alt="Oak tree at Heronbank, University of Warwick" />
+    <img src="{{ '/warwick.jpg' | relative_url }}" alt="Oak tree at Heronbank, University of Warwick" decoding="async" loading="lazy" />
     <div class="travel-entry-caption">
       Heronbank, University of Warwick, England / 2026
     </div>
@@ -136,4 +97,6 @@
       mostly bare, but the first spring leaves had begun to appear. Photograph by <a href="https://michaelchallis.github.io/" target="_blank" rel="noopener noreferrer">Michael Challis</a> (or sometimes, as he prefers, Michael Chatterjee).
     </p>
   </div>
+</div>
+
 </div>
