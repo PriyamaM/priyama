@@ -20,7 +20,7 @@
       </nav>
     </header>
     <main>
-      {% unless page.url == "/" %}<h1>{{ page.title }}</h1>{% endunless %}
+      {% unless page.url == "/" or page.hide_title %}<h1>{{ page.title }}</h1>{% endunless %}
       {{ content }}
     </main>
   </body>
