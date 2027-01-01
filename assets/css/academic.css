@@ -244,3 +244,18 @@ dd { margin: 0 0 .8rem; }
   background: #111;
   height: auto;
 }
+
+/* Oxford winter triptych: preserve the photographs' original framing. */
+.travel-entry-collage { grid-column: 1 / -1; }
+.travel-triptych {
+  display: grid;
+  grid-template-columns: minmax(0, 1535fr) minmax(0, 1536fr) minmax(0, 2817fr);
+  align-items: stretch;
+  gap: .4rem;
+}
+.travel-triptych .travel-photo-link {
+  max-width: none;
+  aspect-ratio: auto;
+  margin: 0;
+}
+.travel-triptych .travel-photo-link img { height: auto; object-fit: contain; }
